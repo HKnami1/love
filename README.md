@@ -1,12 +1,15 @@
-# Toko Arieno - Pengelolaan Produk
+# Template Toko Arieno - Pengelolaan Produk
 
 Aplikasi CRUD produk menggunakan Laravel 12, Blade, MySQL, dan Bootstrap 5.
 
 ## Menjalankan Proyek
 
-Pastikan Laragon aktif dan database `db_toko` tersedia, lalu jalankan:
+Salin folder template ini ke folder baru, buat file environment, lalu siapkan database.
 
 ```powershell
+Copy-Item .env.example .env
+composer install
+C:\laragon\bin\php\php-8.3.30-Win32-vs16-x64\php.exe artisan key:generate
 C:\laragon\bin\php\php-8.3.30-Win32-vs16-x64\php.exe artisan migrate
 C:\laragon\bin\php\php-8.3.30-Win32-vs16-x64\php.exe artisan serve --host=127.0.0.1 --port=8000
 ```
